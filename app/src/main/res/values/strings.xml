@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis HUD</string>
+    <string name="microphone_permission_explanation">Il microfono serve per avviare automaticamente l’ascolto quando l’app è in primo piano.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sfondi e Griglie -->
+    <color name="hud_background">#02080D</color>
+    <color name="hud_grid_line">#102A38</color>
+
+    <!-- Ciano / Blu Neon (Stato Normale / Ascolto / Elaborazione) -->
+    <color name="hud_cyan_primary">#00E5FF</color>
+    <color name="hud_cyan_glow">#4000E5FF</color>
+    <color name="hud_blue_accent">#00B0FF</color>
+
+    <!-- Arancio / Oro Stark (Stato Parlante / Avviso) -->
+    <color name="hud_orange_primary">#FF9100</color>
+    <color name="hud_orange_glow">#40FF9100</color>
+
+    <!-- Rosso Errore -->
+    <color name="hud_red_error">#FF3D00</color>
+</resources>
